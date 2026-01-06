@@ -1,24 +1,20 @@
-# RestoHub
+# RestoHUB Wiki
 
-RestoHub is a food delivery and restaurant discovery web application. Users can browse restaurants, build an order from a restaurant menu, manage delivery addresses and payment methods, and track order status. An admin panel (ActiveAdmin) is provided for managing restaurants, dishes, orders, and users.
+Welcome to the **RestoHUB** project Wiki.
 
-![Landing page (EN)](images/landing-en.png)
+This Wiki documents the user-facing functionality of the application using real UI screenshots.
 
-## Key features
+## Navigation
+- [UI Overview](UI-Overview)
+- [Localization (EN/RU)](Localization)
+- [User Profile](User-Profile)
+- [Restaurants & Ordering](Restaurants-and-Ordering)
 
-- **Authentication & profile** (Devise): sign up / sign in, profile editing, avatar upload.
-- **Localization**: English and Russian UI.
-- **Restaurants catalog**: search + category filters, restaurant cards with delivery details.
-- **Menu & cart**: add/remove items, update quantities, subtotal calculation.
-- **Checkout**: choose delivery address + payment method, add courier comment.
-- **Orders**: order history and **order status tracking**.
-- **Admin panel** (ActiveAdmin): manage restaurants/dishes/orders, update order statuses.
-
-## Pages
-
-- [Localization](Localization)
-- [Profile & Settings](Profile-and-Settings)
-- [Restaurants & Menu](Restaurants-and-Menu)
-- [Cart & Checkout](Cart-and-Checkout)
-- [Orders & Tracking](Orders-and-Tracking)
-- [Admin Panel](Admin-Panel)
+## UI Screenshots (Batch 1)
+This section covers:
+- Home page (EN/RU) + language selector
+- Profile (view/edit)
+- Addresses
+- Payment methods
+- Restaurants browsing + filtering
+- Restaurant page and cart flow
